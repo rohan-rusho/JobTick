@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_background">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/titleJobTick"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="JobTick"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="40dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Input Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/inputCardJobTick"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        android:layout_marginTop="28dp"
+        app:cardCornerRadius="24dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardElevation="6dp"
+        app:layout_constraintTop_toBottomOf="@id/titleJobTick"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enter Your Join Date"
+                android:textSize="16sp"
+                android:textColor="#3650E1"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <EditText
+                android:id="@+id/inputJoinDate"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="YYYY-MM-DD"
+                android:background="@drawable/rounded_input"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:focusable="false"
+                android:clickable="true"
+                android:inputType="none"
+            android:layout_marginBottom="12dp"
+            android:padding="10dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCalculateAnniversary"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="CALCULATE"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/blue_gradient"
+                android:textSize="18sp"
+                android:layout_marginTop="18dp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Result Card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/resultCardJobTick"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:layout_marginStart="22dp"
+        android:layout_marginEnd="22dp"
+        app:cardCornerRadius="18dp"
+        app:cardBackgroundColor="#E3F2FD"
+        app:layout_constraintTop_toBottomOf="@id/inputCardJobTick"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/textAnniversaryResult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Time Spent: --"
+                android:textColor="#00B8D9"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="24dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCopyAnniversary"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="COPY"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/copy"
+                android:textSize="18sp"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnShareAnniversary"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="SHARE"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/share"
+                android:textSize="18sp"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnResetJobTick"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="RESET"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/restart"
+                android:textSize="18sp"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
